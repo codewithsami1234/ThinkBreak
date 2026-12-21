@@ -1,15 +1,21 @@
 # ThinkBreak — Interactive Calculus Learning Platform
-&#x20;\<p align="center">   \<strong>Break Misconceptions. Build Real Understanding.\</strong> \</p>
 
-\<p align="center">   An interactive calculus reasoning platform that helps students challenge incorrect mathematical beliefs through counterexamples, experiments, reflection, and proof of understanding. \</p>
+![ThinkBreak Screenshot](https://github.com/user-attachments/assets/5bd7076b-9213-4d04-a2f5-e25da4252b1f)
 
-\<p align="center">   \<a href="[https://think-break.vercel.app](https://think-break.vercel.app)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Visit_ThinkBreak-16A34A?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_ThinkBreak-16A34A?style=for-the-badge)" alt="Live Demo">   \</a>   \<a href="[https://github.com/codewithsami1234/ThinkBreak](https://github.com/codewithsami1234/ThinkBreak)">     \<img src="[https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Repository">   \</a> \</p>
+### Break Misconceptions. Build Real Understanding.
 
-\<p align="center">   \<a href="#installation">     \<img src="[https://img.shields.io/badge/RUN_LOCALLY-Installation-2563EB?style=for-the-badge](https://img.shields.io/badge/RUN_LOCALLY-Installation-2563EB?style=for-the-badge)" alt="Run Locally">   \</a>   \<a href="#how-it-works">     \<img src="[https://img.shields.io/badge/EXPLORE-How_It_Works-7C3AED?style=for-the-badge](https://img.shields.io/badge/EXPLORE-How_It_Works-7C3AED?style=for-the-badge)" alt="How It Works">   \</a> \</p>
+An interactive calculus reasoning platform that helps students challenge incorrect mathematical beliefs through counterexamples, experiments, reflection, and proof of understanding.
 
----
+<p align="center">
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_ThinkBreak-16A34A?style=for-the-badge)](https://think-break.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codewithsami1234/ThinkBreak)
 
+[![Watch Demo](https://img.shields.io/badge/YOUTUBE-Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/zvSgwST0BXE)
+[![Run Locally](https://img.shields.io/badge/RUN_LOCALLY-Installation-2563EB?style=for-the-badge)](#installation)
+[![How It Works](https://img.shields.io/badge/EXPLORE-How_It_Works-7C3AED?style=for-the-badge)](#how-it-works)
+
+</p>
 
 ---
 
@@ -17,7 +23,11 @@
 
 **Try ThinkBreak:** [https://think-break.vercel.app](https://think-break.vercel.app)
 
-**Source Code:** [https://github.com/codewithsami1234/ThinkBreak](https://github.com/codewithsami1234/ThinkBreak)
+**Source Code:** [GitHub Repository](https://github.com/codewithsami1234/ThinkBreak)
+
+**Video Demonstration:** [Watch ThinkBreak on YouTube](https://youtu.be/zvSgwST0BXE)
+
+
 
 ThinkBreak is designed to help students understand *why* a mathematical idea is correct rather than simply memorize formulas or receive an answer.
 
@@ -25,40 +35,22 @@ The platform follows this learning cycle:
 
 **REASON → DETECT → CHALLENGE → EXPLORE → REBUILD → VERIFY**
 
-## Screenshots
-
-Add screenshots of the actual deployed application here to help visitors understand the interface and learning experience.
-
-Recommended screenshots:
-
-| Screen                 | What it demonstrates                             |
-| ---------------------- | ------------------------------------------------ |
-| Dashboard              | Learning overview and navigation                 |
-| Break My Thinking      | Entering a mathematical claim                    |
-| Misconception X-Ray    | Diagnosis, explanation and counterexample        |
-| Counterexample Lab     | Interactive mathematical experiments             |
-| Product Rule Explorer  | Comparing correct and incorrect derivative rules |
-| Proof of Understanding | Concept check, explanation and transfer problem  |
-| Understanding Map      | Concept status and learning evidence             |
-| Progress               | XP, streaks and achievements                     |
-
 ## Table of Contents
 
-- Overview
-- Key Features
-- Supported Misconceptions
-- How It Works
-- Technology Stack
-- Project Structure
-- Requirements
-- Installation
-- Running the Application
-- Testing
-- Security and Privacy
-- Current Limitations
-- Documentation
-- Contributing
-- License
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Supported Misconceptions](#supported-misconceptions)
+- [How It Works](#how-it-works)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Testing](#testing)
+- [Security and Privacy](#security-and-privacy)
+- [Current Limitations](#current-limitations)
+- [Documentation](#documentation)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Overview
 
@@ -124,15 +116,15 @@ Explore the relationship between a function's value and its derivative.
 
 For a constant function:
 
-[
+\[
 f(x)=c
-]
+\]
 
-its derivative is:
+Its derivative is:
 
-[
+\[
 f'(x)=0
-]
+\]
 
 Students can change the constant and observe that the function's value changes while its derivative remains zero.
 
@@ -142,15 +134,15 @@ Investigate why the derivative of a product is not simply the product of the der
 
 The correct product rule is:
 
-[
+\[
 (fg)'=f'g+fg'
-]
+\]
 
 The experiment compares the correct result with the incorrect assumption:
 
-[
+\[
 (fg)'=f'g'
-]
+\]
 
 Students can explore numerical values and observe the difference.
 
@@ -203,14 +195,14 @@ This makes it easier to inspect the behavior of the rule-based diagnosis system.
 
 ThinkBreak currently supports six calculus misconceptions.
 
-| No. | Misconception                                             | Correct Mathematical Idea                                           |
-| --- | --------------------------------------------------------- | ------------------------------------------------------------------- |
-| 1   | Zero derivative means zero function value                 | A constant function can have a nonzero value and a zero derivative. |
-| 2   | Derivative of a product is the product of derivatives     | Apply the product rule: (f'g+fg').                                  |
-| 3   | Zero derivative always means a maximum or minimum         | A stationary point does not necessarily represent an extremum.      |
-| 4   | Definite integrals are always positive areas              | Definite integrals represent signed accumulation.                   |
-| 5   | A limit requires the function to be defined at that point | A limit can exist even when the function is undefined at the point. |
-| 6   | Every continuous function is differentiable               | Continuity does not guarantee differentiability.                    |
+| No. | Misconception | Correct Mathematical Idea |
+|---|---|---|
+| 1 | Zero derivative means zero function value | A constant function can have a nonzero value and a zero derivative. |
+| 2 | Derivative of a product is the product of derivatives | Apply the product rule: \(f'g+fg'\). |
+| 3 | Zero derivative always means a maximum or minimum | A stationary point does not necessarily represent an extremum. |
+| 4 | Definite integrals are always positive areas | Definite integrals represent signed accumulation. |
+| 5 | A limit requires the function to be defined at that point | A limit can exist even when the function is undefined at the point. |
+| 6 | Every continuous function is differentiable | Continuity does not guarantee differentiability. |
 
 ## How It Works
 
@@ -226,18 +218,18 @@ ThinkBreak follows a structured learning journey:
 
 ## Technology Stack
 
-| Component                 | Technology           |
-| ------------------------- | -------------------- |
-| Framework                 | Next.js              |
-| UI Library                | React                |
-| Language                  | TypeScript           |
-| Styling                   | Tailwind CSS         |
-| Mathematical calculations | TypeScript           |
-| Graph visualization       | SVG                  |
-| Testing                   | Vitest               |
-| State persistence         | Browser localStorage |
-| Deployment                | Vercel               |
-| Version Control           | Git and GitHub       |
+| Component | Technology |
+|---|---|
+| Framework | Next.js |
+| UI Library | React |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Mathematical Calculations | TypeScript |
+| Graph Visualization | SVG |
+| Testing | Vitest |
+| State Persistence | Browser localStorage |
+| Deployment | Vercel |
+| Version Control | Git and GitHub |
 
 ## Project Structure
 
@@ -378,10 +370,10 @@ These limitations are important when interpreting the platform's results.
 
 Additional project documentation:
 
-| Document                | Description                                        |
-| ----------------------- | -------------------------------------------------- |
-| `SETUP.md`              | Project setup and local development instructions   |
-| `EVALUATION.md`         | Evaluation approach and known limitations          |
+| Document | Description |
+|---|---|
+| `SETUP.md` | Project setup and local development instructions |
+| `EVALUATION.md` | Evaluation approach and known limitations |
 | `TECHNICAL_OVERVIEW.md` | Technical architecture and implementation overview |
 
 ## Contributing
@@ -404,9 +396,14 @@ A license should be added to this repository before others assume that the sourc
 
 ## Project Links
 
-- **Live Application:** [https://think-break.vercel.app](https://think-break.vercel.app)
-- **GitHub Repository:** [https://github.com/codewithsami1234/ThinkBreak](https://github.com/codewithsami1234/ThinkBreak)
+- **Live Application:** [ThinkBreak Live Demo](https://think-break.vercel.app)
+- **GitHub Repository:** [ThinkBreak Source Code](https://github.com/codewithsami1234/ThinkBreak)
+- **Video Demonstration:** [Watch on YouTube](https://youtu.be/zvSgwST0BXE)
 
 ---
 
-\<p align="center">   \<strong>ThinkBreak\</strong>   \<br />   Break Misconceptions. Build Real Understanding.   \<br />   \<em>Don't just memorize mathematics. Understand why.\</em> \</p>
+### ThinkBreak
+
+**Break Misconceptions. Build Real Understanding.**
+
+*Don't just memorize mathematics. Understand why.*
