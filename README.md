@@ -35,6 +35,37 @@ The platform follows this learning cycle:
 
 **REASON → DETECT → CHALLENGE → EXPLORE → REBUILD → VERIFY**
 
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/images/break-my-thinking.png" alt="ThinkBreak - Break My Thinking" width="100%">
+      <br>
+      <sub><b>Break My Thinking</b>: Identify misconceptions and examine the reasoning behind mathematical beliefs.</sub>
+    </td>
+    <td width="50%">
+      <img src="docs/images/counterexample-lab.png" alt="ThinkBreak - Counterexample Lab" width="100%">
+      <br>
+      <sub><b>Counterexample Lab</b>: Explore mathematical ideas through interactive experiments and counterexamples.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/images/understanding-map.png" alt="ThinkBreak - Understanding Map" width="100%">
+      <br>
+      <sub><b>Understanding Map</b>: Track concept-level progress using evidence from learning activities.</sub>
+    </td>
+    <td width="50%">
+      <img src="docs/images/proof-of-understanding.png" alt="ThinkBreak - Proof of Understanding" width="100%">
+      <br>
+      <sub><b>Proof of Understanding</b>: Demonstrate conceptual understanding through reasoning and transfer questions.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Table of Contents
 
 - [Overview](#overview)
